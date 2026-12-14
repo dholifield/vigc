@@ -927,6 +927,7 @@ class GraphCalc(W.QWidget):
         self.vb.disableAutoRange()
         self.vb.setLimits(xMin=-1e6, xMax=1e6, yMin=-1e6, yMax=1e6, minXRange=1e-6, minYRange=1e-6)
         self.vb.setRange(xRange=(-10, 10), yRange=(-7, 7), padding=0)
+        self.vb.setAspectLocked(True, ratio=1)
         for angle in (0, 90):
             self.plot.addItem(pg.InfiniteLine(pos=0, angle=angle, movable=False,
                                               pen=pg.mkPen(AXIS, width=1.2)), ignoreBounds=True)
