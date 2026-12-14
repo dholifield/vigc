@@ -1,0 +1,6 @@
+PySide6
+pyqtgraph
+numpy
+sympy
+colorama
+pytest   # only for running the tests
